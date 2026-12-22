@@ -1,6 +1,6 @@
 # Torre dos Desafios
 
-Projeto educativo apresentado em um congresso nacional de tecnologia da educação. A torre usa um sensor ultrassônico para estimar quantos blocos foram empilhados e mostra na interface web a imagem do número correspondente em Libras.
+Projeto educativo apresentado em X Congresso sobre Tecnologias na Educação (Ctrl+E 2026). A torre usa um sensor ultrassônico para estimar quantos blocos foram empilhados e mostra na interface web a imagem do número correspondente em Libras.
 
 ## Como funciona
 
